@@ -23,6 +23,9 @@ Estudio Ciencia de Datos e IA en [ESPOL](https://www.espol.edu.ec) y construyo *
 
 <table>
   <tr>
+    <td colspan="2"><a href="https://github.com/Eduardo12Pacheco/clinica-ceibo-ai-suite"><img src="assets/cards/clinica-suite.svg" width="100%" alt="Clínica Ceibo, suite de agentes de IA: cuatro agentes para la recepción de una clínica dental (WhatsApp, voz, correo y RAG evaluado) con LangGraph, permisos, aprobación humana, guardrails, auditoría y evaluación automática"></a></td>
+  </tr>
+  <tr>
     <td width="50%"><a href="https://github.com/Eduardo12Pacheco/automatizacion-video-noticias"><img src="assets/cards/newsroom.svg" width="100%" alt="Automatización de video para noticias: de la noticia al video con radar, guion con IA, voz, subtítulos y render, todo offline"></a></td>
     <td width="50%"><a href="https://github.com/Eduardo12Pacheco/lakehouse-datos-abiertos-ecuador"><img src="assets/cards/lakehouse.svg" width="100%" alt="Lakehouse de datos abiertos de Ecuador: datos del SRI, INEC y BCE verificados con checksums y modelados con dbt en DuckDB"></a></td>
   </tr>
@@ -60,6 +63,8 @@ Estudio Ciencia de Datos e IA en [ESPOL](https://www.espol.edu.ec) y construyo *
   <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt">
   <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow">
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
   <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest">
   <img src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white" alt="uv">
 </p>
@@ -72,7 +77,7 @@ Estudio Ciencia de Datos e IA en [ESPOL](https://www.espol.edu.ec) y construyo *
 
 ## Busco
 
-Roles junior de **Python / Backend**, **Data Engineer**, **ETL** y **Analytics Engineer**, en remoto o en Guayaquil, donde pueda aportar desde el primer día y seguir aprendiendo.
+Roles junior de **Python / Backend**, **Data Engineer**, **ETL**, **Analytics Engineer** y **Agentes de IA / LLM** (LangGraph, RAG), en remoto o en Guayaquil, donde pueda aportar desde el primer día y seguir aprendiendo.
 
 <br>
 

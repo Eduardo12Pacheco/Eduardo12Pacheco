@@ -104,6 +104,18 @@ def hero(theme: str) -> str:
 
 CARDS = [
     {
+        "slug": "clinica-suite",
+        "width": 1200,
+        "eyebrow": "AGENTES DE IA · LANGGRAPH · RAG",
+        "title": "Clínica Ceibo · suite de agentes de IA",
+        "lines": [
+            "Cuatro agentes para la recepción de una clínica dental: WhatsApp, voz, correo y RAG",
+            "evaluado, con permisos, aprobación humana, guardrails, auditoría y evals en código.",
+        ],
+        "chips": ["LangGraph", "LangChain", "RAG", "Ollama", "FastAPI", "faster-whisper", "React"],
+        "accent": "#3fb950",
+    },
+    {
         "slug": "newsroom",
         "eyebrow": "IA LOCAL · VIDEO",
         "title": "Video de noticias con IA",
@@ -219,6 +231,7 @@ CARDS = [
 def card(data: dict) -> str:
     c = THEMES["dark"]
     accent = data["accent"]
+    w = data.get("width", 600)
     chips, x = [], 40
     for chip in data["chips"]:
         width = int(len(chip) * 10.2 + 28)
@@ -232,16 +245,16 @@ def card(data: dict) -> str:
         f'<text x="40" y="{168 + i * 30}" font-family="{SANS}" font-size="21" fill="{c["muted"]}">{escape(line)}</text>'
         for i, line in enumerate(data["lines"])
     )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-labelledby="t">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 300" width="{w}" height="300" role="img" aria-labelledby="t">
   <title id="t">{escape(data["title"])}</title>
-  <rect width="600" height="300" rx="20" fill="{c["panel"]}"/>
-  <rect x="0.75" y="0.75" width="598.5" height="298.5" rx="19.25" fill="none" stroke="{c["border"]}" stroke-width="1.5"/>
+  <rect width="{w}" height="300" rx="20" fill="{c["panel"]}"/>
+  <rect x="0.75" y="0.75" width="{w - 1.5}" height="298.5" rx="19.25" fill="none" stroke="{c["border"]}" stroke-width="1.5"/>
   <rect x="40" y="34" width="44" height="6" rx="3" fill="{accent}"/>
   <text x="40" y="74" font-family="{MONO}" font-size="16" letter-spacing="2" fill="{accent}">{escape(data["eyebrow"])}</text>
   <text x="40" y="118" font-family="{SANS}" font-size="32" font-weight="700" fill="{c["text"]}">{escape(data["title"])}</text>
   {lines}
   {"".join(chips)}
-  <path d="M548 44 l12 12 l-12 12" fill="none" stroke="{c["muted"]}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M{w - 52} 44 l12 12 l-12 12" fill="none" stroke="{c["muted"]}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
 """
 
